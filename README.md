@@ -92,3 +92,7 @@ A Vercel project builds from this repository (Vite preset). Pushing a branch cre
 ## Data and citation
 
 Afrobarometer Data, 45 countries, Rounds 1–10, 1999–2025, available at <http://www.afrobarometer.org>. Afrobarometer data are copyrighted; send Afrobarometer copies of publications that use them. This site publishes only aggregate estimates, never respondent-level data.
+
+## License
+
+The code is released under the [MIT License](LICENSE). Survey data © Afrobarometer; cite Afrobarometer when using results from this tool and see its terms of use before reusing the estimates.
