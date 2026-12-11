@@ -39,7 +39,7 @@
     "globals": "^17.4.0",
     "tailwindcss": "^4.2.2",
     "topojson-server": "^3.0.1",
-    "vite": "^8.0.1",
+    "vite": "^8.4.2",
     "world-atlas": "^2.0.2"
   }
 }
